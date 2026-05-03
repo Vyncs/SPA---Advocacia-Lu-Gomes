@@ -3,11 +3,11 @@ import { TEAM } from "@/lib/constants";
 export function Team() {
   return (
     <section id="equipe" className="bg-[var(--p-900)] text-[var(--p-50)]">
-      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-24">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-16 sm:py-24">
         <div className="flex items-end justify-between mb-10 flex-wrap gap-6">
           <div>
             <div className="text-[11px] uppercase tracking-[0.32em] text-[var(--accent-500)]">Sócios fundadores</div>
-            <h2 className="serif mt-3 text-[40px] font-medium leading-tight">A banca que conduz seu caso.</h2>
+            <h2 className="serif mt-3 text-[28px] sm:text-[40px] font-medium leading-tight text-balance">A banca que conduz seu caso.</h2>
           </div>
           <a className="text-[12px] uppercase tracking-[0.2em] text-[var(--accent-500)] hover:opacity-80 cursor-pointer">
             Ver equipe completa →

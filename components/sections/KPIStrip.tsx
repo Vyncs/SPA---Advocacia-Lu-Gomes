@@ -36,7 +36,7 @@ function Counter({
   }, [inView, to, prefix, suffix, value]);
 
   return (
-    <div ref={ref} className="serif text-3xl font-semibold text-neutral-900 stat-num">
+    <div ref={ref} className="serif text-2xl sm:text-3xl font-semibold text-neutral-900 stat-num">
       {`${prefix}0${suffix}`}
     </div>
   );
@@ -44,9 +44,9 @@ function Counter({
 
 export function KPIStrip() {
   return (
-    <section className="mx-auto max-w-[1180px] px-6 md:px-10 grid grid-cols-2 md:grid-cols-4 gap-px bg-[var(--neutral-200)] border border-neutral-200 rounded-sm overflow-hidden">
+    <section className="mx-4 sm:mx-auto sm:max-w-[1180px] sm:px-6 md:px-10 grid grid-cols-2 md:grid-cols-4 gap-px bg-[var(--neutral-200)] border border-neutral-200 rounded-sm overflow-hidden">
       {KPIS.map((k) => (
-        <div key={k.label} className="bg-[var(--neutral-0)] px-6 py-7">
+        <div key={k.label} className="bg-[var(--neutral-0)] px-4 sm:px-6 py-5 sm:py-7">
           <Counter to={k.count} prefix={k.prefix ?? ""} suffix={k.suffix ?? ""} />
           <div className="mt-1 text-[11px] uppercase tracking-[0.18em] text-neutral-500">{k.label}</div>
         </div>

@@ -3,28 +3,28 @@ import { whatsappUrl } from "@/lib/constants";
 export function Hero() {
   return (
     <section id="escritorio" className="relative overflow-hidden">
-      <div className="mx-auto max-w-[1180px] px-6 md:px-10 pt-20 pb-24">
-        <div className="grid grid-cols-12 gap-12 items-end">
-          <div className="col-span-12 lg:col-span-7">
-            <div className="flex flex-wrap gap-2">
-              <span className="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-[var(--neutral-50)] px-3 py-1 text-[11px] font-medium text-p700">
-                <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent-500)]" />
-                Especialistas exclusivamente em Direito do Trabalho
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 pt-12 md:pt-20 pb-16 md:pb-24">
+        <div className="lg:grid lg:grid-cols-12 lg:gap-12 lg:items-end">
+          <div className="lg:col-span-7">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-2 items-start">
+              <span className="inline-flex items-start gap-2 rounded-2xl border border-neutral-200 bg-[var(--neutral-50)] px-3 py-1.5 text-[11px] font-medium text-p700 max-w-full">
+                <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-500)]" />
+                <span className="whitespace-normal">Especialistas exclusivamente em Direito do Trabalho</span>
               </span>
               <span
-                className="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-semibold"
+                className="inline-flex items-start gap-2 rounded-2xl px-3 py-1.5 text-[11px] font-semibold max-w-full"
                 style={{ background: "var(--accent-500)", color: "#fff" }}
               >
-                <svg className="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden>
+                <svg className="mt-0.5 h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden>
                   <path d="M20 6 9 17l-5-5" />
                 </svg>
-                Honorários só em caso de êxito
+                <span className="whitespace-normal">Honorários só em caso de êxito</span>
               </span>
             </div>
 
-            <h1 className="serif mt-6 text-[44px] sm:text-[60px] lg:text-[72px] leading-[1.0] font-semibold tracking-[-0.02em] text-neutral-900">
-              Seus direitos<br />
-              trabalhistas, <em className="not-italic font-medium text-p700 underline-deco">resolvidos</em>.
+            <h1 className="serif mt-6 text-[30px] sm:text-[44px] md:text-[60px] lg:text-[72px] leading-[1.1] lg:leading-[1.0] font-semibold tracking-[-0.02em] text-neutral-900 break-words">
+              Seus direitos trabalhistas,{" "}
+              <em className="not-italic font-medium text-p700 underline-deco">resolvidos</em>.
             </h1>
 
             <p className="mt-7 max-w-[480px] text-[16px] leading-7 text-neutral-500">
@@ -62,7 +62,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="col-span-12 lg:col-span-5 relative">
+          <div className="hidden lg:block lg:col-span-5 relative">
             <div className="absolute -top-4 right-0 text-[10px] mono uppercase tracking-[0.3em] text-neutral-400">
               fig. 01 — coluna jônica
             </div>

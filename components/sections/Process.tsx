@@ -25,11 +25,11 @@ const STEPS: Step[] = [
 export function Process() {
   return (
     <section id="processo" className="border-t border-neutral-200 bg-[var(--neutral-50)]">
-      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-20">
-        <div className="flex items-end justify-between mb-12 flex-wrap gap-6">
+      <div className="mx-auto max-w-[1180px] px-6 md:px-10 py-16 sm:py-20">
+        <div className="flex items-end justify-between mb-10 sm:mb-12 flex-wrap gap-6">
           <div>
             <div className="text-[11px] uppercase tracking-[0.18em] text-accent-600">Processo</div>
-            <h2 className="serif mt-2 text-[40px] font-semibold tracking-[-0.02em] text-neutral-900">
+            <h2 className="serif mt-2 text-[28px] sm:text-[40px] font-semibold tracking-[-0.02em] text-neutral-900 text-balance">
               Três passos. Sem burocracia.
             </h2>
           </div>
