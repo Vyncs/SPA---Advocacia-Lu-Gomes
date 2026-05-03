@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>LGomes Advocacia — Trabalhista</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    /* === Paleta Toga & Pergaminho === */
+    --p-50:#F4F1EA;  --p-100:#E8E1D1;  --p-200:#C9BC9C;  --p-300:#A89770;
+    --p-400:#8B7849; --p-500:#6E5E33;  --p-600:#4F4422;  --p-700:#3A3119;
+    --p-800:#2A2412; --p-900:#1B170B;
+    --accent-500:#B08A3E; --accent-600:#8C6B26;
+    --neutral-0:#FFFFFF;
+    --neutral-50:#FAF8F4; --neutral-100:#F1ECE2; --neutral-200:#E2DBCB;
+    --neutral-400:#9C927E; --neutral-500:#6E6655; --neutral-700:#3F3A2C;
+    --neutral-900:#1A1710;
+  }
+  html,body{font-family:'Geist','Inter',system-ui,sans-serif;color:var(--neutral-700);background:var(--neutral-50);}
+  .mono{font-family:'Geist Mono',ui-monospace,Menlo,monospace;}
+  .serif{font-family:'Fraunces',Georgia,serif;letter-spacing:-0.01em;}
+  h1,h2,h3,h4{letter-spacing:-0.015em;}
+  .bg-p50{background:var(--p-50)} .bg-p100{background:var(--p-100)} .bg-p200{background:var(--p-200)}
+  .bg-p700{background:var(--p-700)} .bg-p800{background:var(--p-800)} .bg-p900{background:var(--p-900)}
+  .text-p400{color:var(--p-400)} .text-p700{color:var(--p-700)} .text-p800{color:var(--p-800)} .text-p900{color:var(--p-900)}
+  .text-accent{color:var(--accent-500)} .text-accent-600{color:var(--accent-600)}
+  .border-p100{border-color:var(--p-100)} .border-p200{border-color:var(--p-200)} .border-p700{border-color:var(--p-700)}
+  .border-neutral-200{border-color:var(--neutral-200)}
+  .bg-neutral-0{background:var(--neutral-0)} .bg-neutral-50{background:var(--neutral-50)} .bg-neutral-100{background:var(--neutral-100)}
+  .text-neutral-400{color:var(--neutral-400)} .text-neutral-500{color:var(--neutral-500)} .text-neutral-700{color:var(--neutral-700)} .text-neutral-900{color:var(--neutral-900)}
+  .pillar{background-image:linear-gradient(180deg,var(--p-100) 0%, var(--p-50) 50%, var(--p-100) 100%);}
+  .underline-deco{background:linear-gradient(transparent 60%, var(--accent-500) 60%, var(--accent-500) 90%, transparent 90%);}
+  .stat-num{font-variant-numeric:tabular-nums;}
+  .v-shadow-card{box-shadow:0 1px 3px rgba(0,0,0,.05),0 8px 24px -12px rgba(0,0,0,.12);}
+</style>
+</head>
+<body>
+
+<div class="bg-[var(--neutral-0)]">
+  <!-- topbar -->
+  <div class="border-b border-neutral-200 bg-[var(--neutral-0)] sticky top-0 z-30 backdrop-blur">
+    <div class="mx-auto max-w-[1180px] px-10 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-10 w-10 grid place-items-center rounded-sm bg-p900 overflow-hidden"><img src="assets/logo-lgomes.png" alt="LGomes Advocacia" class="h-10 w-10 object-cover"/></div>
+        <div class="leading-tight">
+          <div class="serif text-[15px] font-semibold text-neutral-900">LGomes Advocacia</div>
+          <div class="text-[10px] mono uppercase tracking-[0.2em] text-neutral-400">Advocacia Trabalhista</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-7 text-[13px] text-neutral-700">
+        <a href="#escritorio" class="hover:text-p700">O escritório</a>
+        <a href="#areas" class="hover:text-p700">Áreas de atuação</a>
+        <a href="#equipe" class="hover:text-p700">Equipe</a>
+        <a href="#publicacoes" class="hover:text-p700">Publicações</a>
+        <a href="#contato" class="hover:text-p700">Contato</a>
+      </nav>
+      <a href="https://wa.me/5513997034815?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="rounded-sm bg-p800 text-[var(--p-50)] px-4 py-2 text-[12px] font-medium tracking-wide hover:bg-p900">Agendar consulta</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section id="escritorio" class="relative overflow-hidden">
+    <div class="mx-auto max-w-[1180px] px-10 pt-20 pb-24">
+      <div class="grid grid-cols-12 gap-12 items-end">
+        <div class="col-span-12 lg:col-span-7">
+          <div class="flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-[var(--neutral-50)] px-3 py-1 text-[11px] font-medium text-p700">
+              <span class="h-1.5 w-1.5 rounded-full bg-[var(--accent-500)]"></span>
+              Especialistas exclusivamente em Direito do Trabalho
+            </span>
+            <span class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-semibold" style="background:var(--accent-500);color:#fff">
+              <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+              Honorários só em caso de êxito
+            </span>
+          </div>
+          <h1 class="serif mt-6 text-[72px] leading-[1.0] font-semibold tracking-[-0.02em] text-neutral-900">
+            Seus direitos<br/>
+            trabalhistas, <em class="not-italic font-medium text-p700 underline-deco">resolvidos</em>.
+          </h1>
+          <p class="mt-7 max-w-[480px] text-[16px] leading-7 text-neutral-500">
+            Análise gratuita do seu caso em até 24 horas. Atendimento online e presencial,
+            do primeiro contato à recepção da indenização.
+          </p>
+          <div class="mt-9 flex items-center gap-3 flex-wrap">
+            <a href="https://wa.me/5513997034815?text=Ol%C3%A1%2C%20gostaria%20de%20calcular%20minha%20indeniza%C3%A7%C3%A3o." target="_blank" rel="noopener" class="rounded-sm bg-p800 px-5 py-3 text-[14px] font-medium text-[var(--p-50)] hover:bg-p900">Calcular minha indenização</a>
+            <a href="#processo" class="rounded-sm border border-neutral-200 px-5 py-3 text-[14px] text-neutral-700 hover:bg-[var(--neutral-50)]">Como funciona ↓</a>
+          </div>
+          <div class="mt-10 flex items-center gap-6 text-[12px] text-neutral-500">
+            <div class="flex -space-x-2">
+              <div class="h-7 w-7 rounded-full border-2 border-[var(--neutral-0)]" style="background:#A89770"></div>
+              <div class="h-7 w-7 rounded-full border-2 border-[var(--neutral-0)]" style="background:#6E5E33"></div>
+              <div class="h-7 w-7 rounded-full border-2 border-[var(--neutral-0)]" style="background:#3A3119"></div>
+              <div class="h-7 w-7 rounded-full border-2 border-[var(--neutral-0)]" style="background:#8B7849"></div>
+            </div>
+            <div><strong class="text-neutral-900">3.218 trabalhadores</strong> atendidos só em 2025</div>
+          </div>
+        </div>
+
+        <!-- coluna jônica -->
+        <div class="col-span-12 lg:col-span-5 relative">
+          <div class="absolute -top-4 right-0 text-[10px] mono uppercase tracking-[0.3em] text-neutral-400">
+            fig. 01 — coluna jônica
+          </div>
+          <div class="relative ml-auto w-[300px] h-[420px] mt-6">
+            <div class="absolute inset-x-6 top-0 h-3 bg-p800 rounded-sm"></div>
+            <div class="absolute inset-x-2 top-3 h-4 bg-p700"></div>
+            <div class="absolute inset-x-8 top-7 bottom-12 pillar border-x-2 border-p200"></div>
+            <div class="absolute inset-x-8 top-7 bottom-12 grid grid-cols-7">
+              <div class="border-r border-[var(--p-200)]/60"></div>
+              <div class="border-r border-[var(--p-200)]/60"></div>
+              <div class="border-r border-[var(--p-200)]/60"></div>
+              <div class="border-r border-[var(--p-200)]/60"></div>
+              <div class="border-r border-[var(--p-200)]/60"></div>
+              <div class="border-r border-[var(--p-200)]/60"></div>
+            </div>
+            <div class="absolute inset-x-2 bottom-8 h-4 bg-p700"></div>
+            <div class="absolute inset-x-0 bottom-0 h-8 bg-p800 rounded-sm"></div>
+            <div class="absolute -left-8 top-1/2 -translate-y-1/2 h-24 w-24 rounded-full border-2 border-[var(--accent-500)] bg-[var(--neutral-0)]/90 backdrop-blur grid place-items-center text-center">
+              <div>
+                <div class="serif text-[10px] uppercase tracking-[0.2em] text-accent-600">OAB/SP</div>
+                <div class="serif text-2xl font-semibold text-p800">37</div>
+                <div class="text-[9px] mono uppercase tracking-[0.2em] text-neutral-500">anos</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPI strip (animated) -->
+  <section class="mx-auto max-w-[1180px] px-10 grid grid-cols-2 md:grid-cols-4 gap-px bg-[var(--neutral-200)] border border-neutral-200 rounded-sm overflow-hidden">
+    <div class="bg-[var(--neutral-0)] px-6 py-7"><div class="serif text-3xl font-semibold text-neutral-900 stat-num" data-count="12400" data-suffix="+">0</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-neutral-500">causas trabalhistas</div></div>
+    <div class="bg-[var(--neutral-0)] px-6 py-7"><div class="serif text-3xl font-semibold text-neutral-900 stat-num" data-count="480" data-prefix="R$ " data-suffix=" mi">R$ 0</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-neutral-500">recuperados em verbas</div></div>
+    <div class="bg-[var(--neutral-0)] px-6 py-7"><div class="serif text-3xl font-semibold text-neutral-900 stat-num" data-count="94" data-suffix="%">0%</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-neutral-500">taxa de êxito em 1ª instância</div></div>
+    <div class="bg-[var(--neutral-0)] px-6 py-7"><div class="serif text-3xl font-semibold text-neutral-900 stat-num" data-count="37" data-suffix=" anos">0 anos</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-neutral-500">de história forense</div></div>
+  </section>
+
+  <!-- ÁREAS -->
+  <section id="areas" class="mx-auto max-w-[1180px] px-10 py-20">
+    <div class="grid grid-cols-12 gap-10">
+      <div class="col-span-12 md:col-span-4">
+        <div class="text-[11px] uppercase tracking-[0.2em] text-accent-600">§ Áreas de atuação</div>
+        <h2 class="serif mt-3 text-4xl font-semibold text-neutral-900 leading-tight">Especializações<br/>do escritório</h2>
+        <p class="mt-4 text-[14px] leading-7 text-neutral-500 max-w-[280px]">
+          Direito material e processual do trabalho, com bancas dedicadas a empregado e empregador.
+        </p>
+      </div>
+      <div class="col-span-12 md:col-span-8 grid sm:grid-cols-2 gap-x-10 gap-y-2">
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">01</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Verbas rescisórias e FGTS</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Aviso prévio, multa de 40%, depósitos não recolhidos.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">02</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Assédio moral e sexual</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Apuração, dano extrapatrimonial e indenizações.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">03</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Horas extras e banco de horas</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Jornada 12×36, sobreaviso, intervalos suprimidos.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">04</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Equiparação salarial</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Funções idênticas, mesma produtividade e perfeição.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">05</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Terceirização ilícita</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Vínculo direto, fraude, responsabilidade subsidiária.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">06</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Acidente de trabalho</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Estabilidade, pensão vitalícia, dano estético.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">07</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Reclamatórias coletivas</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Sindicatos, dissídios e ações de cumprimento.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+        <div class="flex gap-5 py-5 border-b border-neutral-200 group"><div class="serif text-[12px] mono uppercase tracking-[0.15em] text-accent-600 pt-1">08</div><div class="flex-1"><div class="serif text-[18px] font-semibold text-neutral-900 group-hover:text-p700">Compliance trabalhista</div><div class="mt-1 text-[13px] leading-6 text-neutral-500">Auditoria preventiva e adequação à reforma.</div></div><div class="text-neutral-400 group-hover:text-p700 pt-1">→</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRÊS PASSOS -->
+  <section id="processo" class="border-t border-neutral-200 bg-[var(--neutral-50)]">
+    <div class="mx-auto max-w-[1180px] px-10 py-20">
+      <div class="flex items-end justify-between mb-12 flex-wrap gap-6">
+        <div>
+          <div class="text-[11px] uppercase tracking-[0.18em] text-accent-600">Processo</div>
+          <h2 class="serif mt-2 text-[40px] font-semibold tracking-[-0.02em] text-neutral-900">Três passos. Sem burocracia.</h2>
+        </div>
+        <div class="text-[13px] text-neutral-500 max-w-xs">Tudo digital, sem deslocamento, com acompanhamento por WhatsApp.</div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-px bg-[var(--neutral-200)] border border-neutral-200 rounded-sm overflow-hidden">
+        <div class="bg-[var(--neutral-0)] p-8 hover:bg-[var(--neutral-50)] transition flex flex-col">
+          <div class="flex items-center justify-between"><div class="serif text-[44px] font-semibold tracking-[-0.04em] text-p700/40 stat-num">01</div><div class="h-8 w-8 rounded-full border border-neutral-200 grid place-items-center text-neutral-400">→</div></div>
+          <div class="mt-6 serif text-[20px] font-semibold text-neutral-900">Conte seu caso</div>
+          <div class="mt-2 text-[14px] leading-6 text-neutral-500 flex-1">Você responde 7 perguntas em 4 minutos. Anexa carteira de trabalho, contracheque e mensagens.</div>
+        </div>
+        <div class="bg-[var(--neutral-0)] p-8 hover:bg-[var(--neutral-50)] transition flex flex-col">
+          <div class="flex items-center justify-between"><div class="serif text-[44px] font-semibold tracking-[-0.04em] text-p700/40 stat-num">02</div><div class="h-8 w-8 rounded-full border border-neutral-200 grid place-items-center text-neutral-400">→</div></div>
+          <div class="mt-6 serif text-[20px] font-semibold text-neutral-900">Receba o parecer</div>
+          <div class="mt-2 text-[14px] leading-6 text-neutral-500 flex-1">Em até 24h um sócio analisa e te liga com o valor estimado e a estratégia. Sem custo.</div>
+        </div>
+        <div class="bg-[var(--neutral-0)] p-8 hover:bg-[var(--neutral-50)] transition flex flex-col">
+          <div class="flex items-center justify-between"><div class="serif text-[44px] font-semibold tracking-[-0.04em] text-p700/40 stat-num">03</div><div class="h-8 w-8 rounded-full border border-neutral-200 grid place-items-center text-neutral-400">→</div></div>
+          <div class="mt-6 serif text-[20px] font-semibold text-neutral-900">Tire suas dúvidas</div>
+          <div class="mt-2 text-[14px] leading-6 text-neutral-500 flex-1">Atendimento direto pelo WhatsApp com a equipe. Respostas claras, sem juridiquês.</div>
+          <a href="https://wa.me/5513997034815?text=Ol%C3%A1%2C%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 self-start rounded-sm bg-[#25D366] hover:bg-[#1ebe5b] text-white px-4 py-2.5 text-[13px] font-semibold transition">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.768.966-.94 1.164-.174.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SÓCIOS FUNDADORES -->
+  <section id="equipe" class="bg-[var(--p-900)] text-[var(--p-50)]">
+    <div class="mx-auto max-w-[1180px] px-10 py-24">
+      <div class="flex items-end justify-between mb-10 flex-wrap gap-6">
+        <div>
+          <div class="text-[11px] uppercase tracking-[0.32em] text-[var(--accent-500)]">Sócios fundadores</div>
+          <h2 class="serif mt-3 text-[40px] font-medium leading-tight">A banca que conduz seu caso.</h2>
+        </div>
+        <a class="text-[12px] uppercase tracking-[0.2em] text-[var(--accent-500)] hover:opacity-80 cursor-pointer">Ver equipe completa →</a>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="group">
+          <div class="aspect-[3/4] rounded-sm bg-gradient-to-br from-[var(--p-700)] to-[var(--p-900)] border border-white/10 grid place-items-center relative overflow-hidden">
+            <div class="serif text-[80px] text-[var(--accent-500)]/30 group-hover:text-[var(--accent-500)]/50 transition">HA</div>
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] mono uppercase tracking-[0.18em] text-white/40"><span>fig. 01</span><span>retrato</span></div>
+          </div>
+          <div class="mt-3 serif text-[18px] font-medium">Helena Almeida</div>
+          <div class="text-[12px] text-white/50">sócia gestora</div>
+          <div class="text-[10px] mono uppercase tracking-[0.15em] text-[var(--accent-500)] mt-1">TST · Doutora USP</div>
+        </div>
+        <div class="group">
+          <div class="aspect-[3/4] rounded-sm bg-gradient-to-br from-[var(--p-700)] to-[var(--p-900)] border border-white/10 grid place-items-center relative overflow-hidden">
+            <div class="serif text-[80px] text-[var(--accent-500)]/30 group-hover:text-[var(--accent-500)]/50 transition">MV</div>
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] mono uppercase tracking-[0.18em] text-white/40"><span>fig. 02</span><span>retrato</span></div>
+          </div>
+          <div class="mt-3 serif text-[18px] font-medium">Marcos Vasconcelos</div>
+          <div class="text-[12px] text-white/50">litígios estratégicos</div>
+          <div class="text-[10px] mono uppercase tracking-[0.15em] text-[var(--accent-500)] mt-1">Mestre PUC-SP</div>
+        </div>
+        <div class="group">
+          <div class="aspect-[3/4] rounded-sm bg-gradient-to-br from-[var(--p-700)] to-[var(--p-900)] border border-white/10 grid place-items-center relative overflow-hidden">
+            <div class="serif text-[80px] text-[var(--accent-500)]/30 group-hover:text-[var(--accent-500)]/50 transition">BA</div>
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] mono uppercase tracking-[0.18em] text-white/40"><span>fig. 03</span><span>retrato</span></div>
+          </div>
+          <div class="mt-3 serif text-[18px] font-medium">Beatriz Aoki</div>
+          <div class="text-[12px] text-white/50">negociação coletiva</div>
+          <div class="text-[10px] mono uppercase tracking-[0.15em] text-[var(--accent-500)] mt-1">Pós LSE Londres</div>
+        </div>
+        <div class="group">
+          <div class="aspect-[3/4] rounded-sm bg-gradient-to-br from-[var(--p-700)] to-[var(--p-900)] border border-white/10 grid place-items-center relative overflow-hidden">
+            <div class="serif text-[80px] text-[var(--accent-500)]/30 group-hover:text-[var(--accent-500)]/50 transition">RD</div>
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] mono uppercase tracking-[0.18em] text-white/40"><span>fig. 04</span><span>retrato</span></div>
+          </div>
+          <div class="mt-3 serif text-[18px] font-medium">Rafael Dornelles</div>
+          <div class="text-[12px] text-white/50">compliance trabalhista</div>
+          <div class="text-[10px] mono uppercase tracking-[0.15em] text-[var(--accent-500)] mt-1">Master Berkeley</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="border-t border-neutral-200 bg-[var(--neutral-50)]">
+    <div class="mx-auto max-w-[1180px] px-10 py-20">
+      <div class="grid grid-cols-12 gap-10">
+        <div class="col-span-12 md:col-span-4">
+          <div class="text-[11px] uppercase tracking-[0.2em] text-accent-600">§ Perguntas frequentes</div>
+          <h2 class="serif mt-3 text-4xl font-semibold text-neutral-900 leading-tight">As dúvidas que<br/>todo cliente tem.</h2>
+          <p class="mt-4 text-[14px] leading-7 text-neutral-500 max-w-[280px]">Respostas claras, sem juridiquês. Se sua dúvida não está aqui, fale conosco no WhatsApp.</p>
+        </div>
+        <div class="col-span-12 md:col-span-8">
+          <div class="divide-y divide-[var(--neutral-200)] border-t border-b border-neutral-200">
+            <details class="group py-5 cursor-pointer" open><summary class="list-none flex items-center justify-between gap-6"><span class="serif text-[18px] font-semibold text-neutral-900">Quanto custa contratar o escritório? E se eu perder a ação?</span><span class="text-accent-600 text-2xl group-open:rotate-45 transition leading-none">+</span></summary><div class="mt-3 text-[14px] leading-7 text-neutral-500">Para reclamatórias trabalhistas, atuamos no regime de <strong>honorários de êxito</strong>: você só paga se ganharmos a ação. O percentual é definido em contrato (geralmente entre 20 % e 30 % do valor recebido). Se a ação for perdida, você não paga nada além das custas processuais — que, para quem comprova insuficiência financeira, são gratuitas (justiça gratuita).</div></details>
+            <details class="group py-5 cursor-pointer"><summary class="list-none flex items-center justify-between gap-6"><span class="serif text-[18px] font-semibold text-neutral-900">Quanto tempo demora um processo trabalhista?</span><span class="text-accent-600 text-2xl group-open:rotate-45 transition leading-none">+</span></summary><div class="mt-3 text-[14px] leading-7 text-neutral-500">Em média, de <strong>8 a 18 meses</strong> em primeira instância na Justiça do Trabalho de SP. Casos com acordo na audiência inicial podem ser resolvidos em <strong>60 a 90 dias</strong>. Recursos podem estender o prazo, mas, na prática, 70 % dos nossos casos terminam em acordo antes do julgamento.</div></details>
+            <details class="group py-5 cursor-pointer"><summary class="list-none flex items-center justify-between gap-6"><span class="serif text-[18px] font-semibold text-neutral-900">Posso processar mesmo já tendo assinado a rescisão e dado quitação?</span><span class="text-accent-600 text-2xl group-open:rotate-45 transition leading-none">+</span></summary><div class="mt-3 text-[14px] leading-7 text-neutral-500"><strong>Sim.</strong> A homologação da rescisão e a assinatura do TRCT (Termo de Rescisão) <strong>não impedem</strong> o ajuizamento de reclamatória. Você tem até <strong>2 anos</strong> a partir da extinção do contrato para entrar com a ação, abrangendo verbas dos últimos 5 anos trabalhados.</div></details>
+            <details class="group py-5 cursor-pointer"><summary class="list-none flex items-center justify-between gap-6"><span class="serif text-[18px] font-semibold text-neutral-900">Meu antigo chefe ou empresa pode descobrir que estou processando?</span><span class="text-accent-600 text-2xl group-open:rotate-45 transition leading-none">+</span></summary><div class="mt-3 text-[14px] leading-7 text-neutral-500">A empresa será citada — é um requisito processual. Mas existe a <strong>Lei nº 9.029/95</strong> que proíbe expressamente discriminação em razão de ações trabalhistas. Empresas sérias não consultam essa informação em processos seletivos. Além disso, processos trabalhistas têm publicidade <strong>restrita</strong> no PJe-JT, e seu nome não aparece em buscas públicas comuns.</div></details>
+            <details class="group py-5 cursor-pointer"><summary class="list-none flex items-center justify-between gap-6"><span class="serif text-[18px] font-semibold text-neutral-900">Preciso ir ao escritório ou a alguma audiência presencialmente?</span><span class="text-accent-600 text-2xl group-open:rotate-45 transition leading-none">+</span></summary><div class="mt-3 text-[14px] leading-7 text-neutral-500">Não. Todo o atendimento é <strong>100 % digital</strong> — anexos por WhatsApp ou e-mail, assinatura eletrônica de contrato e procuração. Audiências telepresenciais por videoconferência são a regra na Justiça do Trabalho desde 2020. Apenas em casos excepcionais (oitiva de testemunhas estratégicas) você precisa comparecer.</div></details>
+            <details class="group py-5 cursor-pointer"><summary class="list-none flex items-center justify-between gap-6"><span class="serif text-[18px] font-semibold text-neutral-900">Quanto posso receber? Como sei se vale a pena?</span><span class="text-accent-600 text-2xl group-open:rotate-45 transition leading-none">+</span></summary><div class="mt-3 text-[14px] leading-7 text-neutral-500">Depende do tempo de empresa, salário e verbas devidas. Em <strong>análise gratuita de 24 h</strong>, um sócio calcula a estimativa real do seu caso e te liga com o valor projetado e a estratégia. Sem custo, sem compromisso. Em média, nossos clientes recuperam entre <strong>R$ 8 mil e R$ 90 mil</strong>.</div></details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final — Assessoria Jurídica -->
+  <section id="contato" class="mx-auto max-w-[1180px] px-10 py-24 text-center">
+    <div class="text-[11px] uppercase tracking-[0.22em] text-accent-600">Assessoria Jurídica</div>
+    <h3 class="serif mt-3 text-[44px] font-semibold text-neutral-900 leading-[1.1]">Conte seu caso.</h3>
+    <p class="mt-3 serif text-[22px] text-neutral-700 italic">Retornamos em até 24h.</p>
+    <p class="mt-5 max-w-xl mx-auto text-[14px] text-neutral-500">Sigilo absoluto. Honorários apenas em caso de êxito para reclamatórias.</p>
+    <div class="mt-9 flex items-center justify-center gap-3 flex-wrap">
+      <a href="https://wa.me/5513997034815?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 rounded-sm bg-[#25D366] hover:bg-[#1ebe5b] text-white px-7 py-4 text-[14px] font-semibold transition v-shadow-card">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.768.966-.94 1.164-.174.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+        <span>Falar com advogado no WhatsApp</span>
+      </a>
+    </div>
+    <div class="mt-4 text-[11px] mono uppercase tracking-[0.18em] text-neutral-400">via WhatsApp · resposta em horário comercial</div>
+  </section>
+
+  <footer id="publicacoes" class="border-t border-neutral-200 bg-[var(--neutral-0)]">
+    <div class="mx-auto max-w-[1180px] px-10 py-8 flex items-center justify-between text-[11px] mono uppercase tracking-[0.18em] text-neutral-400 flex-wrap gap-3">
+      <span>LGomes Advocacia · OAB/SP</span>
+      <div class="flex items-center gap-5">
+        <a href="#" class="hover:text-p700">Política de Privacidade</a>
+        <a href="#" class="hover:text-p700">LGPD · Tratamento de Dados</a>
+        <a href="#" class="hover:text-p700">Termos</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- Sticky WhatsApp FAB -->
+<a id="waFab" href="https://wa.me/5513997034815?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener"
+   class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-3 rounded-full pl-4 pr-5 py-3.5 text-[13px] font-semibold text-white shadow-lg hover:shadow-xl transition"
+   style="background:#25D366;box-shadow:0 8px 24px -6px rgba(37,211,102,.55),0 4px 12px rgba(0,0,0,.12)">
+  <span class="relative flex h-9 w-9 items-center justify-center">
+    <span class="absolute inset-0 rounded-full bg-white/30 animate-ping"></span>
+    <svg class="relative h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.768.966-.94 1.164-.174.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+  </span>
+  <span class="flex flex-col leading-tight text-left">
+    <span class="text-[10px] mono uppercase tracking-[0.18em] opacity-90">resposta em ~12 min</span>
+    <span>Falar com advogado</span>
+  </span>
+</a>
+
+<script>
+  // Animated counters
+  (function(){
+    const fmt = (n) => n >= 1000 ? n.toLocaleString('pt-BR') : String(n);
+    const animate = (el) => {
+      const target = parseFloat(el.dataset.count || '0');
+      const prefix = el.dataset.prefix || '';
+      const suffix = el.dataset.suffix || '';
+      const dur = 1400;
+      const start = performance.now();
+      const ease = (t) => 1 - Math.pow(1 - t, 3);
+      function step(now){
+        const t = Math.min(1, (now - start) / dur);
+        const v = Math.round(target * ease(t));
+        el.textContent = prefix + fmt(v) + suffix;
+        if(t < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if(e.isIntersecting){ animate(e.target); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll('[data-count]').forEach(el => io.observe(el));
+  })();
+</script>
+
+</body>
+</html>

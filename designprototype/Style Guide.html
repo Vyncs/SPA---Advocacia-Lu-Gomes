@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Style Guide — Almeida &amp; Vasconcelos</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --p-50:#F4F1EA;  --p-100:#E8E1D1;  --p-200:#C9BC9C;  --p-300:#A89770;
+    --p-400:#8B7849; --p-500:#6E5E33;  --p-600:#4F4422;  --p-700:#3A3119;
+    --p-800:#2A2412; --p-900:#1B170B;
+    --accent-500:#B08A3E; --accent-600:#8C6B26;
+    --neutral-0:#FFFFFF;
+    --neutral-50:#FAF8F4; --neutral-100:#F1ECE2; --neutral-200:#E2DBCB;
+    --neutral-400:#9C927E; --neutral-500:#6E6655; --neutral-700:#3F3A2C;
+    --neutral-900:#1A1710;
+  }
+  body{font-family:'Geist',Inter,system-ui,sans-serif;background:var(--neutral-50);color:var(--neutral-700);}
+  .mono{font-family:'Geist Mono',ui-monospace,Menlo,monospace;}
+  .serif{font-family:'Fraunces',Georgia,serif;letter-spacing:-0.01em;}
+  h1,h2,h3,h4{letter-spacing:-0.015em;}
+  .swatch{position:relative}
+  .swatch .copy{position:absolute;inset:auto 6px 6px auto;font-size:10px;background:rgba(0,0,0,.5);color:#fff;padding:2px 5px;border-radius:3px;font-family:'Geist Mono',ui-monospace,monospace;opacity:0;transition:opacity .15s}
+  .swatch:hover .copy{opacity:1}
+  section[id]{scroll-margin-top:90px;}
+  .underline-deco{background:linear-gradient(transparent 60%, var(--accent-500) 60%, var(--accent-500) 90%, transparent 90%);}
+</style>
+</head>
+<body>
+
+<header class="sticky top-0 z-30 border-b border-[var(--neutral-200)] bg-white/85 backdrop-blur">
+  <div class="mx-auto max-w-[1180px] px-8 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="h-9 w-9 grid place-items-center rounded-sm serif text-base text-[var(--p-50)]" style="background:var(--p-800)">A</div>
+      <div class="leading-tight">
+        <div class="serif text-[15px] font-semibold text-[var(--neutral-900)]">Almeida &amp; Vasconcelos</div>
+        <div class="text-[10px] mono uppercase tracking-[0.2em] text-[var(--neutral-400)]">Style Guide v1 · Toga &amp; Pergaminho</div>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 text-[13px] text-[var(--neutral-500)]">
+      <a href="#cores" class="hover:text-[var(--p-700)]">Cores</a>
+      <a href="#tipografia" class="hover:text-[var(--p-700)]">Tipografia</a>
+      <a href="#espacamento" class="hover:text-[var(--p-700)]">Espaçamento</a>
+      <a href="#componentes" class="hover:text-[var(--p-700)]">Componentes</a>
+      <a href="Modelo 01.html" class="font-semibold text-[var(--p-700)]">Ver landing →</a>
+    </nav>
+  </div>
+</header>
+
+<main class="mx-auto max-w-[1180px] px-8 py-14 space-y-20">
+
+<!-- INTRO -->
+<section>
+  <p class="text-[11px] font-medium uppercase tracking-[0.22em] text-[var(--accent-600)]">Design System</p>
+  <h1 class="serif mt-3 text-5xl font-semibold text-[var(--neutral-900)]">Identidade visual <em class="not-italic underline-deco">Toga &amp; Pergaminho</em>.</h1>
+  <p class="mt-5 max-w-2xl text-[15px] leading-7 text-[var(--neutral-500)]">
+    Sistema visual da landing page de advocacia trabalhista — paleta bege quente,
+    marrom-toga e dourado discreto. Tradição, autoridade e modernidade tipográfica.
+    Tokens em CSS Variables, prontos para reuso.
+  </p>
+  <div class="mt-6 grid sm:grid-cols-3 gap-4">
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-4">
+      <div class="text-[10px] mono uppercase tracking-[0.2em] text-[var(--accent-600)]">Conceito</div>
+      <div class="mt-2 serif text-[18px] font-semibold text-[var(--neutral-900)]">Forense moderno</div>
+      <p class="mt-1 text-[12px] text-[var(--neutral-500)]">Editorial sem ser nostálgico. Coluna jônica + métricas digitais.</p>
+    </div>
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-4">
+      <div class="text-[10px] mono uppercase tracking-[0.2em] text-[var(--accent-600)]">Personalidade</div>
+      <div class="mt-2 serif text-[18px] font-semibold text-[var(--neutral-900)]">Sóbria, técnica, próxima</div>
+      <p class="mt-1 text-[12px] text-[var(--neutral-500)]">Linguagem clara. Sem juridiquês excessivo. WhatsApp como canal.</p>
+    </div>
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-4">
+      <div class="text-[10px] mono uppercase tracking-[0.2em] text-[var(--accent-600)]">Aplicações</div>
+      <div class="mt-2 serif text-[18px] font-semibold text-[var(--neutral-900)]">Web · papelaria · social</div>
+      <p class="mt-1 text-[12px] text-[var(--neutral-500)]">Paleta funciona em fundo claro e escuro (sócios fundadores).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CORES ============ -->
+<section id="cores" class="space-y-8">
+  <header class="border-b border-[var(--neutral-200)] pb-3">
+    <p class="text-[11px] font-medium uppercase tracking-[0.22em] text-[var(--neutral-500)]">Seção 1</p>
+    <h2 class="serif mt-1 text-3xl font-semibold text-[var(--neutral-900)]">Paleta de Cores</h2>
+    <p class="mt-2 text-[14px] text-[var(--neutral-500)]">Hover em cada amostra revela o token. Clique copia o hex.</p>
+  </header>
+
+  <!-- primary -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="flex items-baseline justify-between mb-4">
+      <div>
+        <div class="serif text-[18px] font-semibold text-[var(--neutral-900)]">Primary <span class="text-[var(--neutral-500)] font-normal">— Toga (marrom)</span></div>
+        <div class="text-[12px] text-[var(--neutral-500)]">Brand, CTA, fundo escuro de seções premium. Default: <span class="mono">--p-800</span>. Hover: <span class="mono">--p-900</span>.</div>
+      </div>
+      <code class="text-[11px] mono text-[var(--neutral-400)]">--p-{50…900}</code>
+    </div>
+    <div class="grid grid-cols-10 gap-1" data-palette>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm border border-[var(--neutral-200)]" style="background:var(--p-50)" data-c="#F4F1EA"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">50</div><div class="text-[9px] mono text-[var(--neutral-400)]">#F4F1EA</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-100)" data-c="#E8E1D1"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">100</div><div class="text-[9px] mono text-[var(--neutral-400)]">#E8E1D1</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-200)" data-c="#C9BC9C"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">200</div><div class="text-[9px] mono text-[var(--neutral-400)]">#C9BC9C</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-300)" data-c="#A89770"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">300</div><div class="text-[9px] mono text-[var(--neutral-400)]">#A89770</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-400)" data-c="#8B7849"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">400</div><div class="text-[9px] mono text-[var(--neutral-400)]">#8B7849</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-500)" data-c="#6E5E33"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">500</div><div class="text-[9px] mono text-[var(--neutral-400)]">#6E5E33</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-600)" data-c="#4F4422"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">600</div><div class="text-[9px] mono text-[var(--neutral-400)]">#4F4422</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-700)" data-c="#3A3119"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">700</div><div class="text-[9px] mono text-[var(--neutral-400)]">#3A3119</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm ring-2 ring-[var(--accent-500)]" style="background:var(--p-800)" data-c="#2A2412"><span class="copy">copiar</span></div><div class="text-[10px] mono font-semibold text-[var(--p-700)]">800 ★</div><div class="text-[9px] mono text-[var(--neutral-400)]">#2A2412</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--p-900)" data-c="#1B170B"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">900</div><div class="text-[9px] mono text-[var(--neutral-400)]">#1B170B</div></div>
+    </div>
+  </div>
+
+  <!-- accent -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="flex items-baseline justify-between mb-4">
+      <div>
+        <div class="serif text-[18px] font-semibold text-[var(--neutral-900)]">Accent <span class="text-[var(--neutral-500)] font-normal">— Dourado discreto</span></div>
+        <div class="text-[12px] text-[var(--neutral-500)]">Detalhes: regras, eyebrows, marca-texto sob "resolvidos", selo OAB, ícones de seção (§).</div>
+      </div>
+      <code class="text-[11px] mono text-[var(--neutral-400)]">--accent-{500,600}</code>
+    </div>
+    <div class="grid grid-cols-2 gap-3 max-w-md" data-palette>
+      <div class="space-y-1"><div class="swatch h-16 rounded-sm" style="background:var(--accent-500)" data-c="#B08A3E"><span class="copy">copiar</span></div><div class="text-[11px] mono text-[var(--neutral-500)]">accent-500 ★ · #B08A3E</div></div>
+      <div class="space-y-1"><div class="swatch h-16 rounded-sm" style="background:var(--accent-600)" data-c="#8C6B26"><span class="copy">copiar</span></div><div class="text-[11px] mono text-[var(--neutral-500)]">accent-600 (hover) · #8C6B26</div></div>
+    </div>
+  </div>
+
+  <!-- neutral -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="flex items-baseline justify-between mb-4">
+      <div>
+        <div class="serif text-[18px] font-semibold text-[var(--neutral-900)]">Neutral <span class="text-[var(--neutral-500)] font-normal">— Pergaminho</span></div>
+        <div class="text-[12px] text-[var(--neutral-500)]">
+          <span class="mono">0</span> superfícies puras · <span class="mono">50</span> bg seções · <span class="mono">200</span> bordas ·
+          <span class="mono">500</span> body · <span class="mono">900</span> headings.
+        </div>
+      </div>
+      <code class="text-[11px] mono text-[var(--neutral-400)]">--neutral-{0…900}</code>
+    </div>
+    <div class="grid grid-cols-8 gap-1" data-palette>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm border border-[var(--neutral-200)]" style="background:var(--neutral-0)" data-c="#FFFFFF"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">0</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm border border-[var(--neutral-200)]" style="background:var(--neutral-50)" data-c="#FAF8F4"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">50</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--neutral-100)" data-c="#F1ECE2"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">100</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--neutral-200)" data-c="#E2DBCB"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">200</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--neutral-400)" data-c="#9C927E"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">400</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--neutral-500)" data-c="#6E6655"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">500</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--neutral-700)" data-c="#3F3A2C"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">700</div></div>
+      <div class="space-y-1"><div class="swatch h-14 rounded-sm" style="background:var(--neutral-900)" data-c="#1A1710"><span class="copy">copiar</span></div><div class="text-[10px] mono text-[var(--neutral-500)]">900</div></div>
+    </div>
+  </div>
+
+  <!-- regras -->
+  <div class="rounded-sm border border-[var(--p-200)] bg-[var(--p-50)] p-5 text-[13px] text-[var(--neutral-700)]">
+    <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--accent-600)]">Regras de uso</div>
+    <ul class="mt-3 space-y-1.5 text-[13px] leading-6">
+      <li>• <strong>Brand / CTA</strong> → sempre <span class="mono">--p-800</span> (marrom-toga); hover <span class="mono">--p-900</span></li>
+      <li>• <strong>Acentos editoriais</strong> (eyebrow, marca-texto, regras finas) → <span class="mono">--accent-500</span></li>
+      <li>• <strong>Fundo de seção premium</strong> (sócios) → <span class="mono">--p-900</span> com texto <span class="mono">--p-50</span></li>
+      <li>• <strong>WhatsApp</strong> mantém verde de marca <span class="mono">#25D366</span> — não alterar</li>
+      <li>• Nunca usar dourado puro (<span class="mono">#FFD700</span>) — sempre o tom oxidado <span class="mono">--accent-500</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ TIPOGRAFIA ============ -->
+<section id="tipografia" class="space-y-6">
+  <header class="border-b border-[var(--neutral-200)] pb-3">
+    <p class="text-[11px] font-medium uppercase tracking-[0.22em] text-[var(--neutral-500)]">Seção 2</p>
+    <h2 class="serif mt-1 text-3xl font-semibold text-[var(--neutral-900)]">Tipografia</h2>
+    <p class="mt-2 text-[14px] text-[var(--neutral-500)]">
+      <span class="mono">Fraunces</span> (serif editorial) para títulos · <span class="mono">Geist</span> (sans) para UI · <span class="mono">Geist Mono</span> para números, IDs e overlines.
+    </p>
+  </header>
+
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+      <div class="text-[10px] mono uppercase tracking-[0.2em] text-[var(--accent-600)]">Display Serif</div>
+      <div class="serif text-[60px] leading-[1.0] font-semibold text-[var(--neutral-900)] mt-3">Aa</div>
+      <div class="mt-3 text-[12px] text-[var(--neutral-500)] mono">Fraunces · 600 · -0.02em</div>
+      <div class="text-[11px] text-[var(--neutral-400)] mt-1">H1 hero, headings de seção</div>
+    </div>
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+      <div class="text-[10px] mono uppercase tracking-[0.2em] text-[var(--accent-600)]">Body Sans</div>
+      <div class="text-[60px] leading-[1.0] font-medium text-[var(--neutral-900)] mt-3">Aa</div>
+      <div class="mt-3 text-[12px] text-[var(--neutral-500)] mono">Geist · 400 / 500</div>
+      <div class="text-[11px] text-[var(--neutral-400)] mt-1">Parágrafos, links de nav, badges</div>
+    </div>
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+      <div class="text-[10px] mono uppercase tracking-[0.2em] text-[var(--accent-600)]">Mono</div>
+      <div class="mono text-[60px] leading-[1.0] font-medium text-[var(--neutral-900)] mt-3">Aa</div>
+      <div class="mt-3 text-[12px] text-[var(--neutral-500)] mono">Geist Mono · 500</div>
+      <div class="text-[11px] text-[var(--neutral-400)] mt-1">Overlines, KPIs, labels técnicos</div>
+    </div>
+  </div>
+
+  <div class="overflow-hidden rounded-sm border border-[var(--neutral-200)] bg-white">
+    <table class="w-full text-[14px]">
+      <thead class="bg-[var(--neutral-50)] text-[10px] uppercase tracking-[0.18em] text-[var(--neutral-500)]">
+        <tr>
+          <th class="px-5 py-3 text-left font-medium">Token</th>
+          <th class="px-5 py-3 text-left font-medium">Amostra</th>
+          <th class="px-5 py-3 text-left font-medium">Família</th>
+          <th class="px-5 py-3 text-left font-medium mono">Size · Weight · Tracking</th>
+          <th class="px-5 py-3 text-left font-medium">Uso</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-[var(--neutral-200)]">
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">hero</td><td class="px-5 py-4"><span class="serif text-[42px] font-semibold text-[var(--neutral-900)]">Direitos resolvidos</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Fraunces</td><td class="px-5 py-4 mono text-[11px]">72 / 600 / -0.02em</td><td class="px-5 py-4 text-[var(--neutral-500)]">Hero da landing</td></tr>
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">h2</td><td class="px-5 py-4"><span class="serif text-[28px] font-semibold text-[var(--neutral-900)]">Especializações do escritório</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Fraunces</td><td class="px-5 py-4 mono text-[11px]">40 / 600 / -0.02em</td><td class="px-5 py-4 text-[var(--neutral-500)]">Seções</td></tr>
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">h3</td><td class="px-5 py-4"><span class="serif text-[20px] font-semibold text-[var(--neutral-900)]">Conte seu caso</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Fraunces</td><td class="px-5 py-4 mono text-[11px]">20 / 600</td><td class="px-5 py-4 text-[var(--neutral-500)]">Cards, sócios</td></tr>
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">body</td><td class="px-5 py-4"><span class="text-[15px] text-[var(--neutral-500)]">Análise gratuita do seu caso em até 24 horas.</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Geist</td><td class="px-5 py-4 mono text-[11px]">15-16 / 400 / 1.6</td><td class="px-5 py-4 text-[var(--neutral-500)]">Parágrafos, descrições</td></tr>
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">cta</td><td class="px-5 py-4"><span class="text-[14px] font-medium text-[var(--neutral-900)]">Falar com advogado</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Geist</td><td class="px-5 py-4 mono text-[11px]">13-14 / 500</td><td class="px-5 py-4 text-[var(--neutral-500)]">Botões, nav</td></tr>
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">overline</td><td class="px-5 py-4"><span class="text-[11px] mono uppercase tracking-[0.22em] text-[var(--accent-600)]">§ Áreas de atuação</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Geist Mono</td><td class="px-5 py-4 mono text-[11px]">11 / 500 · uppercase · 0.22em</td><td class="px-5 py-4 text-[var(--neutral-500)]">Eyebrow de seções</td></tr>
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">stat</td><td class="px-5 py-4"><span class="serif text-[28px] font-semibold text-[var(--neutral-900)] tabular-nums">12.400+</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Fraunces</td><td class="px-5 py-4 mono text-[11px]">28-44 / 600 · tabular</td><td class="px-5 py-4 text-[var(--neutral-500)]">KPIs, números grandes</td></tr>
+        <tr><td class="px-5 py-4 mono text-[12px] text-[var(--neutral-500)]">caption</td><td class="px-5 py-4"><span class="mono text-[10px] uppercase tracking-[0.2em] text-[var(--neutral-400)]">fig. 01 — coluna jônica</span></td><td class="px-5 py-4 text-[var(--neutral-500)]">Geist Mono</td><td class="px-5 py-4 mono text-[11px]">10 / 500 · uppercase · 0.2-0.3em</td><td class="px-5 py-4 text-[var(--neutral-500)]">Legendas, processo, OAB</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ ESPAÇAMENTO + RAIO ============ -->
+<section id="espacamento" class="space-y-6">
+  <header class="border-b border-[var(--neutral-200)] pb-3">
+    <p class="text-[11px] font-medium uppercase tracking-[0.22em] text-[var(--neutral-500)]">Seção 3</p>
+    <h2 class="serif mt-1 text-3xl font-semibold text-[var(--neutral-900)]">Espaçamento, raio e elevação</h2>
+  </header>
+
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+      <h3 class="text-[15px] font-semibold text-[var(--neutral-900)]">Spacing</h3>
+      <p class="text-[11px] text-[var(--neutral-500)] mt-1">Base 4px</p>
+      <div class="mt-4 space-y-2 text-[12px]">
+        <div class="flex items-center gap-3"><span class="w-8 mono text-[var(--neutral-500)]">2</span><div class="h-2 w-2" style="background:var(--p-800)"></div><span class="mono text-[var(--neutral-400)]">8px</span></div>
+        <div class="flex items-center gap-3"><span class="w-8 mono text-[var(--neutral-500)]">3</span><div class="h-2 w-3" style="background:var(--p-800)"></div><span class="mono text-[var(--neutral-400)]">12px</span></div>
+        <div class="flex items-center gap-3"><span class="w-8 mono text-[var(--neutral-500)]">5</span><div class="h-2 w-5" style="background:var(--p-800)"></div><span class="mono text-[var(--neutral-400)]">20px ★</span></div>
+        <div class="flex items-center gap-3"><span class="w-8 mono text-[var(--neutral-500)]">6</span><div class="h-2 w-6" style="background:var(--p-800)"></div><span class="mono text-[var(--neutral-400)]">24px</span></div>
+        <div class="flex items-center gap-3"><span class="w-8 mono text-[var(--neutral-500)]">10</span><div class="h-2 w-10" style="background:var(--p-800)"></div><span class="mono text-[var(--neutral-400)]">40px ★</span></div>
+        <div class="flex items-center gap-3"><span class="w-8 mono text-[var(--neutral-500)]">20</span><div class="h-2 w-20" style="background:var(--p-800)"></div><span class="mono text-[var(--neutral-400)]">80px (seção)</span></div>
+      </div>
+    </div>
+
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+      <h3 class="text-[15px] font-semibold text-[var(--neutral-900)]">Border Radius</h3>
+      <p class="text-[11px] text-[var(--neutral-500)] mt-1">Padrão sm (2px) — sóbrio, editorial</p>
+      <div class="mt-5 grid grid-cols-3 gap-3 text-center">
+        <div><div class="mx-auto h-12 w-12 border-2" style="border-color:var(--p-800);background:var(--p-50);border-radius:2px"></div><div class="mt-1 text-[11px] mono text-[var(--neutral-500)]">sm · 2px ★</div></div>
+        <div><div class="mx-auto h-12 w-12 border-2" style="border-color:var(--p-800);background:var(--p-50);border-radius:6px"></div><div class="mt-1 text-[11px] mono text-[var(--neutral-500)]">md · 6px</div></div>
+        <div><div class="mx-auto h-12 w-12 border-2 rounded-full" style="border-color:var(--p-800);background:var(--p-50)"></div><div class="mt-1 text-[11px] mono text-[var(--neutral-500)]">full · pill</div></div>
+      </div>
+    </div>
+
+    <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+      <h3 class="text-[15px] font-semibold text-[var(--neutral-900)]">Elevação</h3>
+      <p class="text-[11px] text-[var(--neutral-500)] mt-1">Discreta — sombra só em CTA principal e hover</p>
+      <div class="mt-5 space-y-3">
+        <div class="rounded-sm bg-white p-3 text-[11px] text-[var(--neutral-500)]" style="box-shadow:0 1px 3px rgba(0,0,0,.05)">card · repouso</div>
+        <div class="rounded-sm bg-white p-3 text-[11px] text-[var(--neutral-500)]" style="box-shadow:0 1px 3px rgba(0,0,0,.05),0 8px 24px -12px rgba(0,0,0,.12)">cta · com profundidade</div>
+        <div class="rounded-sm bg-white p-3 text-[11px] text-[var(--neutral-500)]" style="box-shadow:0 24px 48px -16px rgba(0,0,0,.18)">modal · overlay</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPONENTES ============ -->
+<section id="componentes" class="space-y-6">
+  <header class="border-b border-[var(--neutral-200)] pb-3">
+    <p class="text-[11px] font-medium uppercase tracking-[0.22em] text-[var(--neutral-500)]">Seção 4</p>
+    <h2 class="serif mt-1 text-3xl font-semibold text-[var(--neutral-900)]">Componentes</h2>
+  </header>
+
+  <!-- Buttons -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="text-[15px] font-semibold text-[var(--neutral-900)]">Botões</div>
+    <p class="text-[12px] text-[var(--neutral-500)] mt-1">Três variantes: marca (toga), secundário (linha), WhatsApp (verde de marca).</p>
+    <div class="mt-5 flex flex-wrap items-center gap-3">
+      <button class="rounded-sm px-5 py-3 text-[14px] font-medium" style="background:var(--p-800);color:var(--p-50)">Calcular minha indenização</button>
+      <button class="rounded-sm border px-5 py-3 text-[14px]" style="border-color:var(--neutral-200);color:var(--neutral-700)">Como funciona ↓</button>
+      <a class="inline-flex items-center gap-2 rounded-sm px-5 py-3 text-[14px] font-semibold text-white" style="background:#25D366">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.768.966-.94 1.164-.174.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
+        Falar no WhatsApp
+      </a>
+      <a class="text-[13px] underline underline-offset-4 decoration-[var(--accent-500)]" style="color:var(--p-700)">Conhecer a equipe →</a>
+    </div>
+  </div>
+
+  <!-- Badge / Eyebrow -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="text-[15px] font-semibold text-[var(--neutral-900)]">Badges &amp; Eyebrows</div>
+    <div class="mt-5 flex flex-wrap items-center gap-3">
+      <span class="inline-flex items-center gap-2 rounded-full border border-[var(--neutral-200)] bg-[var(--neutral-50)] px-3 py-1 text-[11px] font-medium" style="color:var(--p-700)">
+        <span class="h-1.5 w-1.5 rounded-full" style="background:var(--accent-500)"></span>
+        Especialistas exclusivamente em Direito do Trabalho
+      </span>
+      <span class="text-[11px] mono uppercase tracking-[0.22em]" style="color:var(--accent-600)">§ Áreas de atuação</span>
+      <span class="text-[10px] mono uppercase tracking-[0.32em]" style="color:var(--accent-500)">Sócios fundadores</span>
+    </div>
+  </div>
+
+  <!-- KPI Card -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="text-[15px] font-semibold text-[var(--neutral-900)]">KPI strip</div>
+    <div class="mt-4 grid grid-cols-2 md:grid-cols-4 gap-px bg-[var(--neutral-200)] border border-[var(--neutral-200)] rounded-sm overflow-hidden">
+      <div class="bg-white px-6 py-7"><div class="serif text-3xl font-semibold text-[var(--neutral-900)] tabular-nums">12.400+</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-[var(--neutral-500)]">causas</div></div>
+      <div class="bg-white px-6 py-7"><div class="serif text-3xl font-semibold text-[var(--neutral-900)] tabular-nums">R$ 480 mi</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-[var(--neutral-500)]">recuperados</div></div>
+      <div class="bg-white px-6 py-7"><div class="serif text-3xl font-semibold text-[var(--neutral-900)] tabular-nums">94%</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-[var(--neutral-500)]">taxa de êxito</div></div>
+      <div class="bg-white px-6 py-7"><div class="serif text-3xl font-semibold text-[var(--neutral-900)] tabular-nums">37 anos</div><div class="mt-1 text-[11px] uppercase tracking-[0.18em] text-[var(--neutral-500)]">de história</div></div>
+    </div>
+  </div>
+
+  <!-- Áreas item -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="text-[15px] font-semibold text-[var(--neutral-900)]">Linha de área de atuação</div>
+    <div class="mt-4 max-w-md flex gap-5 py-5 border-b border-[var(--neutral-200)]">
+      <div class="serif text-[12px] mono uppercase tracking-[0.15em] pt-1" style="color:var(--accent-600)">01</div>
+      <div class="flex-1">
+        <div class="serif text-[18px] font-semibold text-[var(--neutral-900)]">Verbas rescisórias e FGTS</div>
+        <div class="mt-1 text-[13px] leading-6 text-[var(--neutral-500)]">Aviso prévio, multa de 40%, depósitos não recolhidos.</div>
+      </div>
+      <div class="text-[var(--neutral-400)] pt-1">→</div>
+    </div>
+  </div>
+
+  <!-- Sócio card -->
+  <div class="rounded-sm border border-[var(--neutral-200)] bg-white p-6">
+    <div class="text-[15px] font-semibold text-[var(--neutral-900)]">Card de sócio (fundo escuro)</div>
+    <div class="mt-4 max-w-[240px] p-4 rounded-sm" style="background:var(--p-900);color:var(--p-50)">
+      <div class="aspect-[3/4] rounded-sm border grid place-items-center relative overflow-hidden" style="background:linear-gradient(to bottom right,var(--p-700),var(--p-900));border-color:rgba(255,255,255,.1)">
+        <div class="serif text-[80px]" style="color:rgba(176,138,62,.3)">HA</div>
+        <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] mono uppercase tracking-[0.18em]" style="color:rgba(255,255,255,.4)"><span>fig. 01</span><span>retrato</span></div>
+      </div>
+      <div class="mt-3 serif text-[18px] font-medium">Helena Almeida</div>
+      <div class="text-[12px]" style="color:rgba(255,255,255,.5)">sócia gestora</div>
+      <div class="text-[10px] mono uppercase tracking-[0.15em] mt-1" style="color:var(--accent-500)">TST · Doutora USP</div>
+    </div>
+  </div>
+</section>
+
+<!-- TOKENS export -->
+<section class="space-y-4">
+  <header class="border-b border-[var(--neutral-200)] pb-3">
+    <p class="text-[11px] font-medium uppercase tracking-[0.22em] text-[var(--neutral-500)]">Anexo</p>
+    <h2 class="serif mt-1 text-3xl font-semibold text-[var(--neutral-900)]">Tokens em CSS Variables</h2>
+    <p class="mt-2 text-[14px] text-[var(--neutral-500)]">Cole no <span class="mono">:root</span> de qualquer projeto novo.</p>
+  </header>
+  <pre class="rounded-sm bg-[var(--p-900)] text-[var(--p-100)] p-5 text-[12px] leading-6 mono overflow-x-auto">
+:root{
+  /* Toga (marrom-toga) */
+  --p-50:#F4F1EA;  --p-100:#E8E1D1;  --p-200:#C9BC9C;  --p-300:#A89770;
+  --p-400:#8B7849; --p-500:#6E5E33;  --p-600:#4F4422;  --p-700:#3A3119;
+  --p-800:#2A2412; --p-900:#1B170B;
+
+  /* Accent (dourado oxidado) */
+  --accent-500:#B08A3E; --accent-600:#8C6B26;
+
+  /* Neutros (pergaminho) */
+  --neutral-0:#FFFFFF;
+  --neutral-50:#FAF8F4; --neutral-100:#F1ECE2; --neutral-200:#E2DBCB;
+  --neutral-400:#9C927E; --neutral-500:#6E6655; --neutral-700:#3F3A2C;
+  --neutral-900:#1A1710;
+}</pre>
+</section>
+
+</main>
+
+<footer class="border-t border-[var(--neutral-200)] mt-16 py-8 text-center text-[11px] mono uppercase tracking-[0.18em] text-[var(--neutral-400)]">
+  Almeida &amp; Vasconcelos · Style Guide v1 · Toga &amp; Pergaminho
+</footer>
+
+<script>
+  document.querySelectorAll('.swatch[data-c]').forEach(el=>{
+    el.style.cursor='pointer';
+    el.addEventListener('click',async()=>{
+      const c=el.dataset.c;
+      try{await navigator.clipboard.writeText(c);
+        const old=el.querySelector('.copy').textContent;
+        el.querySelector('.copy').textContent='copiado ✓';
+        setTimeout(()=>{el.querySelector('.copy').textContent=old;},900);
+      }catch(e){}
+    });
+  });
+</script>
+</body>
+</html>
